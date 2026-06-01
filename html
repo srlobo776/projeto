@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardião Digital - Matemática das Senhas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>🔐 Guardião Digital</h1>
+        <p>A matemática a favor da sua segurança cibernética</p>
+    </header>
+
+    <main class="container">
+        <section class="card" aria-labelledby="crypto-title">
+            <h2 id="crypto-title">Analise a Força da sua Senha</h2>
+            <p class="instruction">Digite uma senha abaixo para calcular a sua entropia matemática em tempo real.</p>
+            
+            <div class="input-group">
+                <label for="senha-input">Sua Senha:</label>
+                <input type="password" id="senha-input" placeholder="Digite sua senha aqui..." autocomplete="off">
+                <button type="button" id="btn-revelar" aria-label="Mostrar senha">👁️</button>
+            </div>
+
+            <div class="meter-container">
+                <div id="forca-barra" class="barra"></div>
+            </div>
+        </section>
+
+        <section class="card" aria-labelledby="math-title">
+            <h2 id="math-title">Diagnóstico Matemático</h2>
+            
+            <div class="status-box" aria-live="polite">
+                <p>Status da Senha: <strong id="status-texto">Vazia</strong></p>
+                <p>Entropia Calculada: <strong id="entropia-valor">0 bits</strong></p>
+            </div>
+
+            <ul class="math-details">
+                <li>Comprimento da Senha ($L$): <span id="calc-l">0</span></li>
+                <li>Variedade de Caracteres ($R$): <span id="calc-r">0</span> tipos</li>
+            </ul>
+
+            <blockquote class="info-block">
+                <strong>Regra de Segurança:</strong> Senhas com mais de <b>80 bits</b> de entropia são consideradas altamente seguras contra supercomputadores atuais.
+            </blockquote>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 - Desenvolvido com foco em ética, matemática e acessibilidade.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
